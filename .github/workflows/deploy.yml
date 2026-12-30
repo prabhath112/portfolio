@@ -20,32 +20,14 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
-      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
-        with:
-          node-version: 22
-          cache: npm
-
-      - name: Install dependencies
-        run: npm ci
-
-      # Analytics ID and contact-form config live in repository variables, not in the source tree.
-      - name: Inject build config
-        env:
-          GA_MEASUREMENT_ID: ${{ vars.GA_MEASUREMENT_ID }}
-          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
-          SUPABASE_PUBLISHABLE_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY }}
-        run: sh scripts/inject-config.sh
-
-      - name: Build (static, prerendered)
-        env:
-          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
-        run: npm run build
+      # The site lives at https://www.prabhath.org.in; Pages only forwards old links there.
+      - run: node scripts/pages-redirect.mjs
 
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
 
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with:
-          path: dist/portfolio/browser
+          path: dist/pages-redirect
 
   deploy:
     needs: build
