@@ -4,16 +4,16 @@ Personal portfolio site, built with Angular.
 
 ## Live
 
-Every push to `main` deploys the same build to three hosts:
+The site is at [www.prabhath.org.in](https://www.prabhath.org.in). Every push to `main` deploys:
 
 | Host | URL |
 |---|---|
 | Vercel | [www.prabhath.org.in](https://www.prabhath.org.in) |
-| GitHub Pages | [prabhath112.github.io/portfolio](https://prabhath112.github.io/portfolio) |
+| GitHub Pages | [prabhath112.github.io/portfolio](https://prabhath112.github.io/portfolio) forwards to the site |
 | Oracle Cloud VM | [rebirth007.duckdns.org](https://rebirth007.duckdns.org) |
 
-GitHub Pages serves the site from `/portfolio/` (`npm run build`); Vercel and the
-VM serve it from the root (`scripts/build-root.sh`). The deploy workflow is
+GitHub Pages only publishes a redirect (`scripts/pages-redirect.mjs`); Vercel and the
+VM serve the site from the root (`scripts/build-root.sh`). The deploy workflow is
 `.github/workflows/deploy.yml`; Vercel builds from `vercel.json`.
 
 ## Stack
