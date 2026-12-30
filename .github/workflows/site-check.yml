@@ -13,7 +13,7 @@ jobs:
   live-site:
     runs-on: ubuntu-latest
     env:
-      SITE: https://prabhath112.github.io/portfolio/
+      SITE: https://www.prabhath.org.in/
     steps:
       - name: Site is up
         run: curl -fsS -o page.html -w '%{http_code}\n' "$SITE"

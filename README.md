@@ -8,7 +8,7 @@ Every push to `main` deploys the same build to three hosts:
 
 | Host | URL |
 |---|---|
-| Vercel | [prabhathkumar.vercel.app](https://prabhathkumar.vercel.app) |
+| Vercel | [www.prabhath.org.in](https://www.prabhath.org.in) |
 | GitHub Pages | [prabhath112.github.io/portfolio](https://prabhath112.github.io/portfolio) |
 | Oracle Cloud VM | [rebirth007.duckdns.org](https://rebirth007.duckdns.org) |
 

@@ -64,7 +64,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: vercel
-      url: https://prabhathkumar.vercel.app
+      url: https://www.prabhath.org.in
     permissions:
       statuses: read
     steps:

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://prabhath112.github.io/portfolio/sitemap.xml
+Sitemap: https://www.prabhath.org.in/sitemap.xml
